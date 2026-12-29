@@ -1,0 +1,52 @@
+{
+  "id": "loving-labrador-dark",
+  "label": "Loving Labrador",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141211",
+    "foreground": "#F3EFE8",
+    "primary": "#E4B363",
+    "primaryForeground": "#171410",
+    "codeForeground": "#F2D399",
+    "sidebar": "#191715",
+    "card": "#1D1B18",
+    "homeGlow": "#E4B3631A",
+    "border": "#F3EFE816",
+    "cardBorder": "#E4B36324",
+    "link": "#E8C178",
+    "success": "#7BC47F",
+    "warning": "#E8B35A",
+    "error": "#E57373",
+    "sidebarStrong": "#110F0E",
+    "cardStrong": "#24211D",
+    "borderStrong": "#F3EFE82B",
+    "cardBorderStrong": "#E4B3633D"
+  },
+  "syntax": {
+    "comment": "#8E8579",
+    "punctuation": "#A69E92",
+    "property": "#E8C178",
+    "deleted": "#E57373",
+    "inserted": "#7BC47F",
+    "tag": "#E0916A",
+    "constant": "#D9A7E0",
+    "number": "#E6A86E",
+    "string": "#A7C98F",
+    "attrName": "#E4B363",
+    "builtin": "#88BBD6",
+    "operator": "#C9B8A3",
+    "variable": "#F3EFE8",
+    "attrValue": "#A7C98F",
+    "keyword": "#E0916A",
+    "function": "#8CC4DF",
+    "className": "#F2D399",
+    "regex": "#E5989B"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/loving-labrador-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

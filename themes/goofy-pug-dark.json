@@ -1,0 +1,52 @@
+{
+  "id": "goofy-pug-dark",
+  "label": "Goofy Pug",
+  "mode": "dark",
+  "seeds": {
+    "background": "#171410",
+    "foreground": "#F5EFE6",
+    "primary": "#E8A65D",
+    "primaryForeground": "#171410",
+    "codeForeground": "#F2C98A",
+    "sidebar": "#1C1814",
+    "card": "#221D18",
+    "homeGlow": "#E8A65D1A",
+    "border": "#F5EFE616",
+    "cardBorder": "#E8A65D24",
+    "link": "#F0B97A",
+    "success": "#83C587",
+    "warning": "#EDBA63",
+    "error": "#E87A82",
+    "sidebarStrong": "#13100D",
+    "cardStrong": "#29231D",
+    "borderStrong": "#F5EFE62B",
+    "cardBorderStrong": "#E8A65D3D"
+  },
+  "syntax": {
+    "comment": "#94887C",
+    "punctuation": "#ADA193",
+    "property": "#F0B97A",
+    "deleted": "#E87A82",
+    "inserted": "#83C587",
+    "tag": "#E8927C",
+    "constant": "#E0A4C8",
+    "number": "#EDBA63",
+    "string": "#A8CC8F",
+    "attrName": "#E8A65D",
+    "builtin": "#8DC0D6",
+    "operator": "#CFC0AF",
+    "variable": "#F5EFE6",
+    "attrValue": "#A8CC8F",
+    "keyword": "#E8927C",
+    "function": "#92C5DE",
+    "className": "#F2C98A",
+    "regex": "#EE9AB0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/goofy-pug-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

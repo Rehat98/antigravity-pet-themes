@@ -1,0 +1,52 @@
+{
+  "id": "guilty-red-panda-dark",
+  "label": "Guilty Red Panda",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101413",
+    "foreground": "#EEF2EF",
+    "primary": "#E0855B",
+    "primaryForeground": "#121614",
+    "codeForeground": "#F0B496",
+    "sidebar": "#151A18",
+    "card": "#1A201E",
+    "homeGlow": "#E0855B1A",
+    "border": "#EEF2EF16",
+    "cardBorder": "#E0855B24",
+    "link": "#E89C76",
+    "success": "#7EC795",
+    "warning": "#E8B968",
+    "error": "#E8767A",
+    "sidebarStrong": "#0D1110",
+    "cardStrong": "#202825",
+    "borderStrong": "#EEF2EF2B",
+    "cardBorderStrong": "#E0855B3D"
+  },
+  "syntax": {
+    "comment": "#84948E",
+    "punctuation": "#9EAEA8",
+    "property": "#E89C76",
+    "deleted": "#E8767A",
+    "inserted": "#7EC795",
+    "tag": "#E0855B",
+    "constant": "#D4A8E0",
+    "number": "#E8B968",
+    "string": "#98CC9E",
+    "attrName": "#E0855B",
+    "builtin": "#88C2D4",
+    "operator": "#BAC7C1",
+    "variable": "#EEF2EF",
+    "attrValue": "#98CC9E",
+    "keyword": "#E0855B",
+    "function": "#8DC8DB",
+    "className": "#F0B496",
+    "regex": "#E896A4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/guilty-red-panda-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
